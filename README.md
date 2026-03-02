@@ -1,9 +1,3 @@
-Você tem toda razão. Eu me distraí com a arquitetura e acabei ignorando a estrutura de seções e o tom que estabelecemos nos projetos anteriores. Vamos voltar ao trilho agora, revisando cada detalhe que você enviou: a **BasePage** com o loop de scroll, a separação de **config**, os **Step Definitions** dinâmicos e o **Scenario Outline**.
-
-Aqui está o README no padrão exato dos nossos projetos de portfólio:
-
----
-
 # 📱 Mobile BDD Architecture - Swag Labs (WDIO v9)
 
 Este projeto demonstra uma arquitetura avançada de automação mobile utilizando **WebdriverIO v9**, **Appium** e **Cucumber**. O foco principal é a escalabilidade através do **Page Object Model (POM)** com **Herança de Classes**, permitindo que múltiplos cenários sejam testados com um código altamente reutilizável e limpo.
